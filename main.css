@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+}
+.ota{
+    width: 100%;
+    height: 480px;
+    /* border: 2px solid black; */
+    background-image: url('XXL\ 2.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+.bola{
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.603);
+}
+.menu{
+    width: 100%;
+    height: 80px;
+    border-bottom: 3px solid white;
+    background-color: #404040;
+    display: flex;
+    justify-content: space-between;
+}
+.menu1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.log{
+    width: 200px;
+    height: 72px;
+    /* border: 1px solid black; */
+}
+.ulli{
+    width: 490px;
+    height: 25px;
+    /* border: 1px solid black; */
+}
+.ulli > ul{
+    display: flex;
+    justify-content: space-between;
+    list-style: none;
+}
+.lii > a{
+    font-family: Arial;
+font-weight: 300;
+font-style: Regular;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+text-decoration: none;
+}
+.lii1 > a{
+    font-family: Arial;
+font-weight: 300;
+font-style: Regular;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+}
+.moskov{
+    width: 290px; 
+    height: 30px;
+    /* border: 1px solid black;  */
+    display: flex;
+    align-items: center; 
+}
+.msk{
+    font-family: Arial;
+font-weight: 300;
+font-style: Regular;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+padding-top: 10px;
+}
+.kon{
+    width: 140px;
+    height: 20px;
+    /* border: 1px solid black; */
+}
+.konn{
+    font-family: Arial;
+font-weight: 300;
+font-style: Regular;
+font-size: 13px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+
+}
+.h1{
+    font-family: Roboto;
+font-weight: 400;
+font-style: Regular;
+font-size: 28px;
+line-height: 100%;
+letter-spacing: 0%;
+text-align: center;
+color: white;
+
+}
+.yoz{
+    width: 100%;
+    height: 40px;
+    /* border: 1px solid black; */
+}
+.yoz1{
+    width: 100%;
+    height: 40px;
+    /* border: 1px solid black; */
+    /* display: flex; */
+    /* justify-content: end; */
+}
+.il{
+    font-family: Arial;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+text-align: center;
+}
+.assa{
+    width: 100%;
+    height: auto;
+    /* border: 1px solid white; */
+}
+.aa1{
+    font-family: Arial;
+font-weight: 400;
+font-style: Regular;
+font-size: 16px;
+line-height: 100%;
+letter-spacing: 0%;
+color: white;
+text-align: center;
+}
+.btn{
+    width: 170px;
+    height: 45px;
+    margin-left: 235px;
+    margin-top: 25px;
+}
+@media(max-width:450px) {
+    
+}
